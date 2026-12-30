@@ -1,5 +1,9 @@
 # Subagent Verification Gate Spec Skill for ChatGPT/Codex
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A subagent verification gate spec skill for ChatGPT/Codex that specifies verification gates where subagent work is checked before it counts as done.
 
 This subagent verification gate spec is for creators and builders who use ChatGPT/Codex and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable subagent verification gate spec workflow instead of improvising each time.
